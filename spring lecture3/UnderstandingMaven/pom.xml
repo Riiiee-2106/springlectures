@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--root tag project-->
+<!--	rules (schema design of your project)-->
+<!--	cannot put any tag-->
+
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <!--	pom version-->
+    <modelVersion>4.0.0</modelVersion>
+
+    <!--		quniuely identifies your project-->
+    <!--		domain name is used for group id-->
+    <groupId>org.example</groupId>
+    <!--		name of your project-->
+    <artifactId>UnderstandingMaven</artifactId>
+    <!--		version of your project-->
+
+    <version>1.0-SNAPSHOT ${author.name}</version>
+
+    <packaging>jar</packaging>
+
+    <!--	properties - key value pair - we can make our own key-->
+    <properties>
+        <!--		we can use this key value anywhere in the project pom-->
+            <author.name>Richa</author.name>
+        <maven.compiler.source>23</maven.compiler.source>
+        <maven.compiler.target>23</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+
+<!--    <repositories>-->
+<!--        <id>company-repo</id>-->
+<!--        <url>http://repo.coderarmy.in/maven</url>-->
+<!--    </repositories>-->
+    <dependencies>
+
+        <dependency>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
+            <version>9.4.0</version>
+        </dependency>
+
+        <!-- Source: https://mvnrepository.com/artifact/org.hibernate.orm/hibernate-core -->
+        <dependency>
+            <groupId>org.hibernate.orm</groupId>
+            <artifactId>hibernate-core</artifactId>
+            <version>7.4.17.Final</version>
+        </dependency>
+    </dependencies>
+
+</project>
