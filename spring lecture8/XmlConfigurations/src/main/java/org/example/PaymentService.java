@@ -1,0 +1,16 @@
+//package org.example;
+//
+//public class PaymentService {
+//
+//    private String type;
+//    private int retryCount;
+//
+//    public PaymentService(String type,int retryCount){
+//        this.type = type;
+//        this.retryCount = retryCount;
+//    }
+//
+//    public void pay(){
+//        System.out.println("payment done! type of payment is "+type+ " with "+retryCount+" counts");
+//    }
+//}
